@@ -1,6 +1,6 @@
 # Memory Map
 
-Memory Map is an interactive world map for opening location based memories. Select a marker to open the collection linked to that place. The South Pole marker is currently informational and has no linked collection.
+Memory Map is an interactive world map for opening location based memories based on real visit and data by Bisi Silva. Select a marker to open the collection linked to that place. The South Pole marker is currently informational and has no linked collection.
 
 ## Run locally
 
